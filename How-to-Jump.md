@@ -1,5 +1,3 @@
-## Learn how to jump as a quizzer with Virtual Quiz
-
 ### 1 Quizzer
 When there is only one person quizzing, he can jump in two ways:
 1. By pressing the jump button displayed once you have joined a quiz round.
