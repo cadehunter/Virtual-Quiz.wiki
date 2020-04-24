@@ -1,1 +1,1 @@
-Welcome to the Virtual-Quiz wiki!
+Welcome to the Virtual-Quiz wiki! Here you can learn everything there is to know about using Virtual Quiz.
