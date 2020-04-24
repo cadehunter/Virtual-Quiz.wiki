@@ -1,4 +1,3 @@
-# How to Jump
 ## Learn how to jump as a quizzer with Virtual Quiz
 
 ### 1 Quizzer
